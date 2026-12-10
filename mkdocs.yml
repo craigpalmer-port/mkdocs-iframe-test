@@ -1,0 +1,33 @@
+site_name: Engineering Handbook (demo)
+site_description: Demo MkDocs Material site used to test embedding in a Port iframe widget.
+site_url: https://craigpalmer-port.github.io/mkdocs-iframe-test/
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - content.code.copy
+
+# Navigation is authored here, not derived from the folder layout.
+nav:
+  - Home: index.md
+  - Start here:
+      - Welcome: handbook/welcome.md
+      - How we deploy: handbook/deploying.md
+  - Reference:
+      - Admonition gallery: reference/admonitions.md
+      - Glossary: reference/glossary.md
+  - Engineering principles: principles.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
